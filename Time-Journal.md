@@ -6,7 +6,7 @@
 
 01/10/2018 (3 hours) - made basic entrance and exit sprites, started making a simple test level
 
-01/11/2018 (4) - finished a basic test level with walking and falling physics implemented, a working entrance and exit, and Tech Mechs with placeholder sprites
+01/11/2018 (4 hours) - finished a basic test level with walking and falling physics implemented, a working entrance and exit, and Tech Mechs with placeholder sprites
 
 01/12/2018 (3 hours) - started coding the driller physics and behaviors
 
@@ -16,6 +16,10 @@
 
 01/14/2018 (4 hours) - finished implementing driller physics, 
 
-01/15.2018 (1 hour) - updated journal and brainstormed next steps
+01/15/2018 (1 hour) - updated journal and brainstormed next steps
 
-Total time: 33 hours
+01/17/2018 (3 hours) - added the jackhammer skill to the game
+
+01/18/2018 (3 hours) - started implementing the grappling hook skill, and brainstormed how to implement anti-gravity and the skillbar
+
+Total time: 39 hours
