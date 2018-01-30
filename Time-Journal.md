@@ -20,6 +20,24 @@
 
 01/17/2018 (3 hours) - added the jackhammer skill to the game
 
-01/18/2018 (3 hours) - started implementing the grappling hook skill, and brainstormed how to implement anti-gravity and the skillbar
+01/18/2018 (3 hours) - started implementing the grappling hook skill, and brainstormed how to implement anti-gravity and the skill panel
 
-Total time: 39 hours
+01/19/2018 (4 hours) - fully implemented a crude grappling hook skill, met with professor and discussed project
+
+01/20/2018 (2 hours) - started created the learning objectives and grading rubric for professor, and patched a few bugs with the grappler skill
+
+01/22/2018 (2 hours) - finished the grading rubric, sent it to the professor, and brainstormed the implementation of the anti-gravity skill
+
+01/23/2018 (2 hours) - started coding the anti-gravity skill and added a skill panel
+
+01/24/2018 (2 hours) - finished coding the anti-gravity skill and added images/numbers to the skill panel
+
+01/25/2018 (3 hours) - implemented simple screen-scrolling and tied the numbers on the skill panel to the amount of skills you have left. Also implemented a finite amount of skills
+
+01/26/2018 (3 hours) - made adjustments to the techmech.py file to allow the other skills to work properly when used in conjunction with the anti-gravity skill
+
+01/28/2018 (3 hours) - made a simple animation for the driller skill, and started restructuring the techmech.py file to accommodate loading in sprite sheets as class variables, and making the constants.py file for quick global variable edits
+
+01/29/2018 (2 hours) - created some simple animations for the jackhammer skill in paint, fully implemented the animation code in the techmech.py file, and patched a few bugs
+
+Total time: 62 hours
