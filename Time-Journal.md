@@ -40,4 +40,6 @@
 
 01/29/2018 (2 hours) - created some simple animations for the jackhammer skill in paint, fully implemented the animation code in the techmech.py file, and patched a few bugs
 
-Total time: 62 hours
+01/30/2018 (2 hours) - made a sample walking animation for the Tech Mechs.
+
+Total time: 64 hours
