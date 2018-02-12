@@ -40,6 +40,26 @@
 
 01/29/2018 (2 hours) - created some simple animations for the jackhammer skill in paint, fully implemented the animation code in the techmech.py file, and patched a few bugs
 
-01/30/2018 (2 hours) - made a sample walking animation for the Tech Mechs.
+01/30/2018 (2 hours) - made a sample walking animation for the Tech Mechs
 
-Total time: 64 hours
+01/31/2018 (1 hour) - updated the driller animation and slowed down its drilling speed.
+
+02/02/2018 (3 hours) - changed the exit and entrance sprites, and started work on making the exit leave when the level is over
+
+02/03/2018 (2 hours) - implemented the exit leaving after the level, and started reworking how the game handles object trigger area detection
+
+02/04/2018 (2 hours) - added a release rate, and finished work on the trigger area detection
+
+02/05/2018 (3 hours) - started moving a lot on the code in main.py into a game.py file to keep the code clean
+
+02/06/2018 (2 hours) - continued porting a lot of the main.py code into game.py
+
+02/07/2018 (2 hours) - finished the game.py code
+
+02/09/2018 (2 hours) - made graphics for the cautioner skill and fixed the release rate collision detection
+
+02/10/2018 (2 hours) - implemented the cautioner skill, which can turn Tech Mechs around by placing a caution sign
+
+02/11/2018 (3 hours) - fixed bugs in the cautioner skill and updated the test level with (temporary) open-source graphics
+
+Total time: 86 hours
