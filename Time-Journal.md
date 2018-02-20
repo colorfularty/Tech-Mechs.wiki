@@ -62,4 +62,16 @@
 
 02/11/2018 (3 hours) - fixed bugs in the cautioner skill and updated the test level with (temporary) open-source graphics
 
-Total time: 86 hours
+02/12/2018 (2 hours) - added the land mine skill and graphics
+
+02/13/2018 (2 hours) - fixed bugs in the land mine skill
+
+02/15/2018 (2 hours) - made a title screen and improved several animations and graphics
+
+02/16/2018 (2 hours) - met with advisor to show project, made plans for improvements over the next few weeks, and started fixing the skill class
+
+02/17/2018 (2 hours) - finished implementing the OO command style for the skill class
+
+02/19/2018 (3 hours) - made lego graphics and changed the import format of the program
+
+Total time: 99 hours
