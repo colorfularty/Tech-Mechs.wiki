@@ -74,4 +74,28 @@
 
 02/19/2018 (3 hours) - made lego graphics and changed the import format of the program
 
-Total time: 99 hours
+02/21/2018 (2 hours) - made more lego graphics
+
+02/22/2018 (3 hours) - made more lego graphics and starting planning the level editor
+
+02/24/2018 (2 hours) - fixed bugs in the OO command style for skill usage
+
+02/25/2018 (2 hours) - added transparency to all terrain pieces in the lego tileset
+
+03/03/2018 (2 hours) - started creating the level editor, allowing simple terrain insertion
+
+03/04/2018 (2 hours) - continued making the level editor, allowing terrain movement
+
+03/05/2018 (2 hours) - continued making the level editor, allowing flipping, inverting, and rotating terrain
+
+03/07/2018 (2 hours) - continued making the level editor, allowing you to change the piece of terrain selected
+
+03/08/2018 (2 hours) - continued making the level editor, adding a skills screen where you can change a level's skillset
+
+03/09/2018 (2 hours) - fixed many bugs in single player arising from changed code structure for benefit of level editor
+
+03/10/2018 (3 hours) - continued making the level editor, creating a details screen with many widgets to modify level attributes
+
+03/14/2018 (1 hour) - started planning text box improvements in the editor and updated journal entries
+
+Total time: 123 hours
